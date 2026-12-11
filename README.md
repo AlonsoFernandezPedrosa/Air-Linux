@@ -1,9 +1,9 @@
 
-![Eduacation made easy.jpg](assets/Banners + Assets Banners/Eduacation made easy.jpg)
 ___
 
 # Air Linux.md
 
+![Eduacation made easy.jpg](assets/Banners + Assets Banners/Eduacation made easy.jpg)
 ## Conceptos clave
 
 ### Que es Air Linux
@@ -46,7 +46,7 @@ Las ideas son originales y el código también. El README no está asistido por 
 
 Lo único en lo que la IA ha colaborado profundamente es en el logo, no cuento con un buen nivel de diseño de logotipos, es por eso que Gemini con un prompt escrito por un humano hizo este logo:
 
-![Gemini_Generated_Image_xt7l1yxt7l1yxt7l.png](../../../../Descargas/Gemini_Generated_Image_xt7l1yxt7l1yxt7l.png "Gemini_Generated_Image_xt7l1yxt7l1yxt7l.png")
+![Gemini_Generated_Image_xt7l1yxt7l1yxt7l.png](assets/Logo/Gemini_Generated_Image_xt7l1yxt7l1yxt7l.png)
 
 del que a posteriori se hizo una simplificación hecha por mí, en Inkscape tomando de base ese.
 
