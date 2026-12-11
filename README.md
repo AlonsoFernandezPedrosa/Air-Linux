@@ -3,7 +3,8 @@ ___
 
 # Air Linux.md
 
-![Eduacation made easy.jpg](assets/Banners + Assets Banners/Eduacation made easy.jpg)
+![education_made_easy.jpg](assets/Banners + Assets Banners/education_made_easy.jpg)
+
 ## Conceptos clave
 
 ### Que es Air Linux
@@ -54,9 +55,7 @@ del que a posteriori se hizo una simplificación hecha por mí, en Inkscape toma
 
 Por último, no soy hablante nativo de Inglés, soy español y mi nivel de inglés no es suficientemente alto como para escribir todo esto, la IA ha trabajado en la traducción de este README y en algunas partes más. El texto original en español está disponible en GitHub igualmente y se puede consultar.
 ___
-![a complete open source suite.jpg](assets/Banners + Assets Banners/a complete open source suite.jpg)
-
-
+![a_complete_open_source_suite.jpg](assets/Banners + Assets Banners/a_complete_open_source_suite.jpg)
 
 
 ### Conjunto de apps y programas con el que cuenta
@@ -79,7 +78,7 @@ ___
 
 Todo esto se instalaría en el script del que se habla a continuación
 
-![the script.jpg](assets/Banners + Assets Banners/the script.jpg)
+![the_script.jpg](assets/Banners + Assets Banners/the_script.jpg)
 
 ### post-install.sh
 
@@ -101,7 +100,8 @@ Cada parte en el script es señalada con su respectivo comentario.
 
 Todos los fondos/iconos/assets del sistema personalizados son descargados directamente del repositorio de GitHub, sin estar subidos a ningún otro sitio.
 
-![a modern boot manager.jpg](assets/Banners + Assets Banners/a modern boot manager.jpg)
+![a_modern_boot_manager.jpg](assets/Banners + Assets Banners/a_modern_boot_manager.jpg)
+
 ### Gestor de arranque
 
 Se usara rEFInd como gestor de arranque alternativo al tradicional GRUB, con un tema personalizado y ocultando las opciones no necesarias, dejando solo 3: Inciar sistema, apagar y reiniciar.
