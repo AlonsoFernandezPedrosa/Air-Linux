@@ -3,7 +3,7 @@ ___
 
 # Air Linux.md
 
-![education_made_easy.jpg](assets/Banners%20+%20Assets Banners/education_made_easy.jpg)
+![education_made_easy.jpg](assets/Banners%20+%20Assets%20Banners/education_made_easy.jpg)
 
 ## Conceptos clave
 
