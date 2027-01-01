@@ -41,7 +41,7 @@ Una distro completa es un trabajo que puede llevar años, sin hablar de que requ
 
 ### ¿Cómo se usa la IA en este proyecto?
 
-Se asegura que mínimo el 95% del código está escrito por un humano (yo, en este caso), lo que está escrito/muy asistido por IA está completamente señalado con un comentario en el script. La IA no ha hecho este trabajo, es una herramienta de colaboración menor.
+Se asegura que mínimo el 95% del código está escrito por un humano (yo, en este caso), lo que está escrito/muy asistido por IA está completamente señalado con un comentario en el script. La IA no ha hecho este trabajo, es una herramienta de colaboración menor. Un LLM ha trabajado en investigación de artículos, agilizando el trabajo pero sin dar instrucciones de como hacer nada.
 
 Las ideas son originales y el código también. El README no está asistido por IA.
 
